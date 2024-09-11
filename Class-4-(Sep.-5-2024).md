@@ -56,7 +56,7 @@ Data Sec Methods
 * Minimization
 * * Limiting data to what is strictly necessary
 * Masking
-* * Concealing the data elements
+* * Creating a copy of the data, but using obfuscation to remove sensitive elements
 * Tokenization
 * * Replacing sensitive info with nonsensitive placeholders
 * Restrictions
