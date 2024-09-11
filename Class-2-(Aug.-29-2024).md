@@ -63,7 +63,9 @@ Attack nation's infrastructure to cause chaos and panic
 ---
 
 Threat Vectors and Attack Surfaces:
+
 Software Supply Chains
+
 Open-Source Software (by adding malicious code)
 
 ---
@@ -76,11 +78,14 @@ Categories of Vulnerabilities:
 
 Software
 * Weakness in a program
+
 Hardware
 * Weakness in a physical object
 * Difficulty patching firmware, legacy platforms, End-of-life (EOM) hardware
+
 Misconfiguration
 * Wrongly implemented configuration settings
+
 Day-Zero Vulnerabilities
 * Weaknesses that have just been identified in newly released software
 * No patch available
@@ -91,9 +96,12 @@ Day-Zero Vulnerabilities
 
 Impacts of attacks:
 Data loss
+
 Data breach
+
 Data exfiltration
 * Detectable via high network usage
+
 Identity theft
 
 ---
@@ -103,18 +111,23 @@ If setting up anything, change IP / Username / Password
 ---
 
 Ports
+
 Used for various applications to connect
+
 HTTP: 80
+
 FTP: 21
 
 ---
 
 Firewalls
+
 Block access to disallowed things
 
 ---
 
 Frameworks / Standards
+
 Regulations:
 * Broadly-Applicable
 * Industry-Specific
