@@ -1,0 +1,1 @@
+Quizzes are less quizzes, more riddles / puzzles. Try to figure out what keyword the question wants.
